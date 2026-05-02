@@ -47,3 +47,37 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# =========================
+# Bioinformatics / RNA-seq
+# =========================
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.bai
+*.counts
+*.tsv.gz
+
+# Large data files
+*.rds
+*.RDS
+*.feather
+*.parquet
+*.h5
+*.h5ad
+
+# Results / outputs
+results/
+output/
+plots/
+figures/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
