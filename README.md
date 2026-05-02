@@ -5,6 +5,8 @@ Code associated with the manuscript:
 **DNA damage drives a unique, Alzheimer’s disease-relevant senescent state in neurons**  
 DOI: https://doi.org/10.64898/2026.04.02.716205
 
+This repository contains RNA-seq, WGCNA, and RRHO analyses used to characterize neuronal senescence and its relevance to Alzheimer's disease.
+
 ---
 
 ## Data
@@ -22,6 +24,34 @@ RNA-seq data used in this study are available from GEO:
 - `scripts/wgcna/` — WGCNA preprocessing, module detection, and network analyses
 - `scripts/external_datasets/` — reanalysis of published datasets (e.g., Grubman 2019, Mertens 2021, ROSMAP)
 - `scripts/rrho/` — RRHO comparisons across DEG signatures
+
+---
+
+## Python environment
+
+Python dependencies used for the WGCNA notebooks are listed in `requirements.txt`.
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## External datasets
+
+External datasets used for comparison analyses were downloaded separately and are not included in this repository.
+
+### Grubman 2019
+- GSE138852_counts.csv.gz
+- GSE138852_covariates.csv.gz
+
+### Mertens 2021
+- all.txt
+- metadata.tsv
+
+### ROSMAP
+- 3 excitatory neuron `.rds` files (downloaded 2024-07-16)
+- ROSMAP_clinical.xlsx
 
 ---
 
@@ -45,3 +75,19 @@ nextflow run nf-core/rnaseq -r 3.14.0 -profile docker \
   --max_cpus 8 \
   --max_memory 20.GB \
   -resume
+```
+
+---
+
+## Notes
+
+- Raw FASTQ files and large intermediate datasets are not included in this repository.
+- This repository reflects the analysis used for the manuscript.
+- A tagged release will correspond to the final published version of the code.
+
+## Authors and contributions
+
+- **Jun-Wei Hughes** — primary analysis and code development
+- **Fiona Senchyna** — contributed to analysis code and development
+- **Kevin Schneider** — contributed to analysis code and development
+- **Tyler A. U. Hilsabeck** — contributed to WGCNA analysis code
