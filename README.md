@@ -25,8 +25,23 @@ RNA-seq data used in this study are available from GEO:
 
 ---
 
-## Notes
+## How to run
 
-- Raw FASTQ files and large intermediate datasets are not included in this repository.
-- Scripts currently contain local file paths and may require modification before running on other systems.
-- This repository reflects the analysis used for the manuscript; a tagged release will correspond to the final published version.
+This repository contains downstream RNA-seq analysis scripts used after transcript quantification.
+
+### 1. Quantify RNA-seq reads
+
+Raw FASTQ files were processed using `nf-core/rnaseq` with Salmon quantification:
+
+```bash
+nextflow run nf-core/rnaseq -r 3.14.0 -profile docker \
+  --input /path/to/samplesheet_local.csv \
+  --outdir /path/to/results/rnaseq_salmon_fastqc_notrim \
+  --pseudo_aligner salmon \
+  --skip_alignment \
+  --skip_trimming \
+  --fasta /path/to/GRCh38.primary_assembly.genome.fa.gz \
+  --gtf /path/to/gencode.v49.primary_assembly.annotation.gtf.gz \
+  --max_cpus 8 \
+  --max_memory 20.GB \
+  -resume
