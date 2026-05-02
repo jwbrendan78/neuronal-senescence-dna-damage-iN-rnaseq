@@ -81,5 +81,3 @@ figures/
 # OS junk
 .DS_Store
 Thumbs.db
-
-Update .gitignore for RNA-seq project
