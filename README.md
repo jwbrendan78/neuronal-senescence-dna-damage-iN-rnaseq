@@ -24,6 +24,7 @@ RNA-seq data used in this study are available from GEO:
 - `scripts/wgcna/` — WGCNA preprocessing, module detection, and network analyses
 - `scripts/external_datasets/` — reanalysis of published datasets (e.g., Grubman 2019, Mertens 2021, ROSMAP)
 - `scripts/rrho/` — RRHO comparisons across DEG signatures
+- `scripts/single_cell/` - processing, clustering, annotation, and differential expression of single cell RNA-seq
 
 ---
 
